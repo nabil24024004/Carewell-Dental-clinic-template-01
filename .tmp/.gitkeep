@@ -1,0 +1,4 @@
+# Temporary files directory
+# This folder holds intermediate files during processing.
+# Contents can be safely deleted and regenerated.
+# Do not commit actual temp files to version control.
