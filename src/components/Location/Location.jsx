@@ -27,7 +27,7 @@ const Location = () => {
             </motion.p>
 
             <div className="contact-details">
-              <motion.div 
+              <motion.div
                 className="contact-item"
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -41,7 +41,7 @@ const Location = () => {
                 </div>
               </motion.div>
 
-              <motion.div 
+              <motion.div
                 className="contact-item"
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -55,7 +55,7 @@ const Location = () => {
                 </div>
               </motion.div>
 
-              <motion.div 
+              <motion.div
                 className="contact-item"
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -71,9 +71,9 @@ const Location = () => {
               </motion.div>
             </div>
 
-            <motion.a 
-              href="https://maps.google.com" 
-              target="_blank" 
+            <motion.a
+              href="https://maps.google.com"
+              target="_blank"
               className="directions-btn"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
@@ -84,24 +84,22 @@ const Location = () => {
             </motion.a>
           </div>
 
-          <motion.div 
+          <motion.div
             className="map-container glass"
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
           >
-            {/* Mock map interface - in a real app, this would be a Google Map component */}
-            <div className="mock-map">
-              <div className="map-overlay">
-                <div className="marker-pulse">
-                  <div className="marker-core" />
-                </div>
-                <div className="location-pin-card glass">
-                  <strong>Carewell Dental</strong>
-                  <span>Clinic • Dania</span>
-                </div>
-              </div>
-            </div>
+            <iframe
+              title="Carewell Dental Clinic Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14608.123456789012!2d90.41234567890123!3d23.75123456789012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ1JzA0LjQiTiA5MMKwMjQnNDQuNCJF!5e0!3m2!1sen!2sbd!4v1234567890123!5m2!1sen!2sbd"
+              width="100%"
+              height="100%"
+              style={{ border: 0, borderRadius: 'var(--radius-lg)' }}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </motion.div>
         </div>
       </div>
